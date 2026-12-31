@@ -51,6 +51,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "a stand-in draft from the decompiler hint with the scrap-heap allocator and parser vtable calls"
+      ],
+      "still_differs": "the candidate is a third shorter; the local scope object that owns the buffer is not recovered, and the prior record shows the exception state lacks an action where a noexcept draft calls terminate",
+      "suspected_cause": "the body is the Fallout 4 sibling parser test and the inlined scope destructor is not noexcept; both the sibling body and the non-noexcept destructor are needed together",
+      "best_similarity": 19.6,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "opencode-go/qwen4-max",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

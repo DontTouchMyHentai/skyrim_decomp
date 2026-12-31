@@ -19,6 +19,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the unlink and release loop from the decompiler hint; a local reference to the geometry list"
+      ],
+      "still_differs": "the target keeps this in rdi and the node in rbx with an exception state and rbx/rsi home saves; the candidate keeps this in rcx and has no exception state; same instruction count",
+      "suspected_cause": "an inlined RAII or smart-pointer temporary whose destructor was eliminated left the empty exception states, and the register schedule follows from it",
+      "best_similarity": 40.1,
+      "similarity_basis": "aligned matching bytes of the last compare (unverified)",
+      "model": "opencode-go/qwen4-max",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1577170.cpp"
+      }
     }
   ]
 }
