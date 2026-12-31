@@ -3,14 +3,14 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
-// 0x1577170 BSLight::RemoveGeometryListFence
+// 0x1577170 BSLight::RemoveStaleGeometry
 // Adapted bodies: none
 #include "include/1577170/BSLight_1577170.h"
 
 #include <intrin.h>
 
 // Unlinks the fence item, then walks the rest of the geometry list releasing each reference.
-void BSLight::RemoveGeometryListFence()
+void BSLight::RemoveStaleGeometry()
 {
     BSTriShapeList& list = geomList;
     BSTriShapeListItem* item = geomListFence;

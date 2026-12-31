@@ -2,7 +2,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing.
 // BSLight, NiRefObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSTriShapeListItem, BSTriShapeList, GeomRef_1577170, GeomElement_1577170, RefObject_1577170, next, prev, element, head, tail, count, fenceItem, geomList, geomListFence, unknown10, unknown38, unknown70, refCount: GUESS(low) STANDIN
+// BSLight::RemoveStaleGeometry, geomListFence: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSTriShapeListItem, BSTriShapeList, GeomRef_1577170, GeomElement_1577170, RefObject_1577170, next, prev, element, head, tail, count, fenceItem, geomList, unknown10, unknown38, unknown70, refCount: GUESS(low) STANDIN
 // Function1569260, Function1569e80: external callees, labelled in their own units
 #pragma once
 
@@ -42,7 +43,7 @@ class BSLight : public NiRefObject
 {
 public:
     virtual ~BSLight();                 // 00
-    void RemoveGeometryListFence();     // compared: 0x1577170
+    void RemoveStaleGeometry();         // compared: 0x1577170
 
     std::uint8_t        unknown10[0x8];   // 10
     BSTriShapeList      geomList;         // 18
