@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1603fa0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a stand-in UI element/list draft with the vftable check and float bounds from the decompiler hint"
+      ],
+      "still_differs": "the candidate is little more than half the target length and only a few bytes align; the float comparisons and the branch layout are not recovered",
+      "suspected_cause": "the float bounds tests and the hit-result stores need the exact UI element layout and comparison spellings, which the decompiler hint does not pin down",
+      "best_similarity": 2.8,
+      "similarity_basis": "aligned matching bytes of the last compare (unverified)",
+      "model": "opencode-go/qwen4-max",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1603fa0.cpp"
+      }
+    }
+  ]
+}
