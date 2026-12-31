@@ -18,6 +18,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "an emission-helper constructor for a stand-in base holding the value array; a CI hash line naming the regular destructor"
+      ],
+      "still_differs": "the candidate binds the deleting destructor; the regular destructor is an undeclared alias, and the target is the regular form with a single base-vftable store after the cleanup",
+      "suspected_cause": "a second copy of the FxResponseArgsList destructor whose emission context is not identified; the regular destructor is not emitted as a standalone definition here",
+      "best_similarity": 1.5,
+      "similarity_basis": "aligned matching bytes of the last compare (unverified)",
+      "model": "opencode-go/qwen4-max",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/972920.cpp"
+      }
     }
   ]
 }

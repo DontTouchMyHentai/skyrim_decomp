@@ -35,6 +35,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a read-after-write sum with the second vector copied after; a local reference to the first component; 16-byte alignment"
+      ],
+      "still_differs": "the target reloads the first component into the reused vector register and adds the constant as a memory operand, and stores with the float move; the candidate loads the constant first and stores with the integer move",
+      "suspected_cause": "the original reaches the second vector through an inlined helper and the addend folds as a memory operand in a schedule the natural spellings do not reproduce",
+      "best_similarity": 39.5,
+      "similarity_basis": "aligned matching bytes of the best compare (unverified)",
+      "model": "opencode-go/qwen4-max",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c24300.cpp"
+      }
     }
   ]
 }
